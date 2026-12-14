@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A beginner-friendly webpage built with HTML, CSS and JavaScript.">
+  <title>Explore the Web | Task 1</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">E</span><span>Explore<span class="brand-accent">Web</span></span></a>
+      <div class="nav-links"><a href="#about">About</a><a href="#learn">What you'll learn</a><a href="#resources">Resources</a></div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HTML · CSS · JAVASCRIPT</p>
+        <h1>Build something <span>great</span> for the web.</h1>
+        <p class="hero-text">Every website starts with a few simple building blocks. Explore the basics, experiment with code, and turn your ideas into an interactive webpage.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#learn">Start exploring</a><button class="button button-secondary" id="helloButton" type="button">Say hello</button></div>
+      </div>
+      <div class="hero-image-wrap">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=85" alt="Laptop displaying code on a developer's desk" class="hero-image">
+        <div class="image-note"><span class="status-dot"></span> Ideas become experiences</div>
+      </div>
+    </section>
+    <section class="intro section" id="about"><div class="container intro-grid"><div><p class="eyebrow">THE FIRST STEP</p><h2>Welcome to the world of web development.</h2></div><p class="intro-text">Web development is the process of creating websites and applications for the internet. HTML gives a page its structure, CSS makes it look appealing, and JavaScript adds behavior that responds to people.</p></div></section>
+    <section class="learning section container" id="learn">
+      <div class="section-heading"><p class="eyebrow">THREE CORE TECHNOLOGIES</p><h2>Learn the building blocks</h2><p>Each technology has a clear role. Together, they create the websites we use every day.</p></div>
+      <div class="cards">
+        <article class="info-card"><div class="card-icon html-icon">5</div><h3>HTML</h3><p>HTML provides the structure and meaning of web content using elements such as headings, paragraphs, images, and links.</p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">Explore HTML ↗</a></article>
+        <article class="info-card"><div class="card-icon css-icon">✳</div><h3>CSS</h3><p>CSS controls presentation: colors, typography, spacing, and responsive layouts that adapt to different screens.</p><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer">Explore CSS ↗</a></article>
+        <article class="info-card"><div class="card-icon js-icon">JS</div><h3>JavaScript</h3><p>JavaScript makes pages interactive with actions such as responding to clicks, validating forms, and updating content.</p><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer">Explore JavaScript ↗</a></article>
+      </div>
+    </section>
+    <section class="callout section" id="resources"><div class="container callout-inner"><div><p class="eyebrow">KEEP PRACTICING</p><h2>Your next idea starts with one line of code.</h2><p>Use the free MDN guides to keep learning and experimenting.</p></div><a class="button button-light" href="https://developer.mozilla.org/en-US/docs/Learn" target="_blank" rel="noopener noreferrer">Visit learning resources ↗</a></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><p>© <span id="year"></span> ExploreWeb · Created for Web Development Task 1</p><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
